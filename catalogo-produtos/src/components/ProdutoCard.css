@@ -1,0 +1,62 @@
+.produto-card {
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(8px);
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.produto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.08);
+}
+
+.produto-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.produto-card h3 {
+  margin: 10px 0 6px;
+  font-size: 16px;
+  color: #111827;
+}
+
+.descricao {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.preco {
+  margin-top: 8px;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.acoes {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.acoes button {
+  flex: 1;
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.acoes button:first-child {
+  background: #2563eb;
+  color: white;
+}
+
+.acoes .excluir {
+  background: #ef4444;
+  color: white;
+}
